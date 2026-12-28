@@ -2,7 +2,7 @@
 
 **Ich helfe Menschen, mit neuer Technik und ihren Daten sicher zu werden.**
 
-Dieses Profil ist neu, die Rolle nicht. Im IT-Service habe ich Kolleg:innen ohne IT-Hintergrund in Systeme und Abläufe eingearbeitet. Im Kundenservice habe ich Anliegen so dokumentiert, dass Fachabteilungen damit weiterarbeiten konnten. In der Pädagogik kamen Gesprächsführung, Abstimmung und Deeskalation dazu.
+Dieses Profil ist neu, die Rolle nicht. Im IT-Service habe ich Kolleg:innen ohne IT-Hintergrund in Systeme und Abläufe eingearbeitet und im Kundenservice dokumentierte ich Anliegen so, dass Fachabteilungen verlässlich damit weiterarbeiten konnten. In der Pädagogik kamen insbesondere Gesprächsführung, Abstimmung und Deeskalation dazu.
 
 SQL und Python habe ich zuerst im Selbststudium gelernt. Seit September 2026 vertiefe ich beides zusammen mit BI im Vollzeit-Bootcamp der WBS Coding School (bis Januar 2027). Die Zertifizierung zum Scrum Master folgt voraussichtlich im Februar 2027.
 
