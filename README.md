@@ -1,0 +1,29 @@
+# Moin, ich bin Dominik-Kay 🌴
+
+**Ich helfe Menschen, mit neuer Technik und ihren Daten sicher zu werden.**
+
+Dieses Profil ist neu, die Rolle nicht. Im IT-Service habe ich Kolleg:innen ohne IT-Hintergrund in Systeme und Abläufe eingearbeitet. Im Kundenservice habe ich Anliegen so dokumentiert, dass Fachabteilungen damit weiterarbeiten konnten. In der Pädagogik kamen Gesprächsführung, Abstimmung und Deeskalation dazu.
+
+SQL und Python habe ich zuerst im Selbststudium gelernt. Seit September 2026 vertiefe ich beides zusammen mit BI im Vollzeit-Bootcamp der WBS Coding School (bis Januar 2027). Die Zertifizierung zum Scrum Master folgt voraussichtlich im Februar 2027.
+
+## So arbeite ich
+- **Erst fragen, dann bauen:** offene Punkte festhalten statt raten → [Klärungsprotokoll](https://github.com/Dominik-Kay-Hantusch/Auslands-Metadaten-Pruefer/blob/main/KLAERUNGSPROTOKOLL.md), [User Stories](https://github.com/Dominik-Kay-Hantusch/Auslands-Metadaten-Pruefer/blob/main/ANFORDERUNGEN.md)
+- **Regeln offenlegen:** jede Einstufung lässt sich nachrechnen, in SQL und in Python → [SQL-Views](https://github.com/Dominik-Kay-Hantusch/Auslands-Metadaten-Pruefer/blob/main/sql/02_views.sql)
+- **Einfach erklären:** Ergebnisse so aufbereiten, dass man ohne Technikkenntnisse damit arbeiten kann → [Kurzanleitung](https://github.com/Dominik-Kay-Hantusch/Auslands-Metadaten-Pruefer/blob/main/KURZANLEITUNG.md), [Glossar](https://github.com/Dominik-Kay-Hantusch/Auslands-Metadaten-Pruefer/blob/main/GLOSSAR.md)
+
+## Projekte
+**[Auslands-Metadaten-Prüfer](https://github.com/Dominik-Kay-Hantusch/Auslands-Metadaten-Pruefer)**<br>
+Welche Musiktitel sollte ein Fachbereich zuerst prüfen? 50 Einträge geprüft, 49 mit Lücke in öffentlichen Daten, 17 davon mit Priorität A.
+
+**[City Weather Pipeline](https://github.com/Dominik-Kay-Hantusch/city-weather-pipeline)**<br>
+Koordinaten von Wikipedia, Wetter per API, dazu eine Oberfläche mit Palmen und Sonnenuntergang. Entstanden aus der Idee, Tkinter auszuprobieren. Den Code habe ich selbst geschrieben.
+
+## Werkzeuge
+SQL (MySQL) · Python (pandas) · Tableau · Power BI · Git und GitHub Actions · generative KI mit Prüfprotokoll
+
+## Kontakt
+Ab Februar 2027 in Vollzeit verfügbar, remote aus Flensburg · [LinkedIn](https://www.linkedin.com/in/dominik-kay-hantusch/)
+
+*In short: I help people feel confident with new technology and their data, using clear rules and simple guides.*
+
+Happy to live, learn, laugh and code! Schön, dass du dir die Zeit genommen hast, bis hierhin zu lesen.
