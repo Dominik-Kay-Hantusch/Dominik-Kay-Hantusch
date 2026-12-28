@@ -4,7 +4,7 @@
 
 Dieses Profil ist neu, die Rolle nicht. Im IT-Service habe ich Kolleg:innen ohne IT-Hintergrund in Systeme und Abläufe eingearbeitet und im Kundenservice dokumentierte ich Anliegen so, dass Fachabteilungen verlässlich damit weiterarbeiten konnten. In der Pädagogik kamen insbesondere Gesprächsführung, Abstimmung und Deeskalation dazu.
 
-SQL und Python habe ich zuerst im Selbststudium gelernt. Vom September bis November 2026 vertiefte ich beides zusammen mit BI im Vollzeit-Bootcamp der WBS Coding School. Die Zertifizierung zum Scrum Master folgt voraussichtlich im Februar 2027.
+SQL und Python habe ich zuerst im Selbststudium gelernt. Vom September bis Dezember 2026 vertiefte ich beides zusammen mit BI im Vollzeit-Bootcamp der WBS Coding School. Die Zertifizierung zum Scrum Master folgt voraussichtlich im Februar 2027.
 
 ## So arbeite ich
 - **Erst fragen, dann bauen:** offene Punkte festhalten statt raten → [Klärungsprotokoll](https://github.com/Dominik-Kay-Hantusch/Auslands-Metadaten-Pruefer/blob/main/KLAERUNGSPROTOKOLL.md), [User Stories](https://github.com/Dominik-Kay-Hantusch/Auslands-Metadaten-Pruefer/blob/main/ANFORDERUNGEN.md)
