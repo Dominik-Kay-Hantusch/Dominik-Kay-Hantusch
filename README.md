@@ -20,6 +20,9 @@ Welche Musiktitel sollte ein Fachbereich zuerst prüfen? 50 Einträge geprüft, 
 **[PDF Masker](https://github.com/Dominik-Kay-Hantusch/PDF-Masker)**<br>
 Wie lässt ein Team KI mit vertraulichen Finanzberichten arbeiten, ohne die echten Zahlen herauszugeben? Im Beispielbericht 72 Zahlen maskiert, alle Werte aus der KI-Antwort richtig zurückübersetzt, dazu ein [Plan für die Einführung im Team](https://github.com/Dominik-Kay-Hantusch/PDF-Masker/blob/main/docs/EINFUEHRUNG.md). Mit KI-Unterstützung umgesetzt, Anforderungen, Design, Methodik und Entscheidungen von mir. Der Code ist privat, im Gespräch zeige ich ihn gern.
 
+**[Ladefinder SH](https://github.com/Dominik-Kay-Hantusch/ladefinder-sh)**<br>
+Das Telefon klingelt, ein E-Auto muss laden: Wo sind die drei nächsten Ladesäulen? Postleitzahl eingeben und die nächsten Schnelllader in Schleswig-Holstein sehen, auch ohne Internet. Fallstudie mit erfundener Kundin, gespielt von einer KI. Daten mit Python und SQL aufbereitet, dazu mein erstes eigenes JavaScript. Gestaltung und Teile des Codes mit KI umgesetzt.
+
 **[City Weather Pipeline](https://github.com/Dominik-Kay-Hantusch/city-weather-pipeline)**<br>
 Koordinaten von Wikipedia, Wetter per API, dazu eine Oberfläche mit Palmen und Sonnenuntergang. Entstanden aus der Idee, Tkinter auszuprobieren. Den Code habe ich selbst geschrieben.
 
